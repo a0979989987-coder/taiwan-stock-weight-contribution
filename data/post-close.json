@@ -1,6 +1,65 @@
 {
   "reports": [
     {
+      "date": "2026-12-02",
+      "collectedAt": "2026-12-03T05:30:53.031Z",
+      "checkedAt": "2026-12-03T05:30:53.031Z",
+      "cash": {
+        "date": "2026-12-02",
+        "close": 41252.01,
+        "change": -288.03,
+        "turnover": 1022452984539,
+        "changePct": -0.6933792071456839,
+        "status": "ok",
+        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261203",
+        "collectedAt": "2026-12-03T05:30:53.031Z"
+      },
+      "institutions": {
+        "date": "2026-12-02",
+        "foreign": -267118057,
+        "trust": 4914085686,
+        "dealer": -5694560937,
+        "total": -1047593308,
+        "status": "ok",
+        "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261202",
+        "collectedAt": "2026-12-03T05:30:53.031Z"
+      },
+      "quote": {
+        "date": "2026-12-02",
+        "contract": "202612",
+        "close": 41159,
+        "change": -377,
+        "changePct": -0.91,
+        "status": "ok",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F02&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-03T05:30:53.031Z"
+      },
+      "futures": {
+        "date": "2026-12-01",
+        "product": "TX",
+        "rows": {
+          "dealer": {
+            "tradingNet": 103,
+            "openInterestNet": -3889
+          },
+          "trust": {
+            "tradingNet": 151,
+            "openInterestNet": 106311
+          },
+          "foreign": {
+            "tradingNet": -568,
+            "openInterestNet": -110584
+          }
+        },
+        "status": "stale",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F01&commodityId=TXF",
+        "collectedAt": "2026-12-02T06:01:57.202Z",
+        "error": "The operation was aborted due to timeout"
+      },
+      "complete": false,
+      "message": "今日尚無完整收盤資料，顯示最近交易日。"
+    },
+    {
       "date": "2026-12-01",
       "collectedAt": "2026-12-02T06:01:57.202Z",
       "checkedAt": "2026-12-02T06:01:57.202Z",
