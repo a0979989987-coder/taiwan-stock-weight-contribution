@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-03",
-      "collectedAt": "2026-12-04T06:20:09.963Z",
-      "checkedAt": "2026-12-04T06:20:09.963Z",
+      "collectedAt": "2026-12-04T06:46:05.095Z",
+      "checkedAt": "2026-12-04T06:46:05.095Z",
       "cash": {
         "date": "2026-12-03",
         "close": 42043.09,
@@ -12,7 +12,7 @@
         "changePct": 1.917676253835874,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261204",
-        "collectedAt": "2026-12-04T06:20:09.963Z"
+        "collectedAt": "2026-12-04T06:46:05.095Z"
       },
       "institutions": {
         "date": "2026-12-03",
@@ -22,7 +22,7 @@
         "total": 50839276948,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261203",
-        "collectedAt": "2026-12-04T06:20:09.963Z"
+        "collectedAt": "2026-12-04T06:46:05.095Z"
       },
       "futures": {
         "date": "2026-12-03",
@@ -43,7 +43,7 @@
         },
         "status": "ok",
         "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F03&commodityId=TXF",
-        "collectedAt": "2026-12-04T06:20:09.963Z"
+        "collectedAt": "2026-12-04T06:46:05.095Z"
       },
       "quote": {
         "date": "2026-12-03",
@@ -53,7 +53,7 @@
         "changePct": 2.15,
         "status": "ok",
         "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F03&marketCode=0&commodity_id=TX",
-        "collectedAt": "2026-12-04T06:20:09.963Z"
+        "collectedAt": "2026-12-04T06:46:05.095Z"
       },
       "complete": true,
       "message": "今日尚無完整收盤資料，顯示最近交易日。"
