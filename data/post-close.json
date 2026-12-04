@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-03",
-      "collectedAt": "2026-12-03T10:31:48.001Z",
-      "checkedAt": "2026-12-03T10:31:48.001Z",
+      "collectedAt": "2026-12-04T06:17:42.683Z",
+      "checkedAt": "2026-12-04T06:17:42.683Z",
       "cash": {
         "date": "2026-12-03",
         "close": 42043.09,
@@ -11,18 +11,28 @@
         "turnover": 783412230305,
         "changePct": 1.917676253835874,
         "status": "ok",
-        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261203",
-        "collectedAt": "2026-12-03T10:31:48.001Z"
+        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261204",
+        "collectedAt": "2026-12-04T06:17:42.683Z"
       },
       "institutions": {
         "date": "2026-12-03",
-        "foreign": 36320693475,
-        "trust": 9096323391,
+        "foreign": 34376843475,
+        "trust": 9232284681,
         "dealer": 7230148792,
-        "total": 52647165658,
+        "total": 50839276948,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261203",
-        "collectedAt": "2026-12-03T10:31:48.001Z"
+        "collectedAt": "2026-12-04T06:17:42.683Z"
+      },
+      "quote": {
+        "date": "2026-12-03",
+        "contract": "202612",
+        "close": 41999,
+        "change": 882,
+        "changePct": 2.15,
+        "status": "ok",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F03&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-04T06:17:42.683Z"
       },
       "futures": {
         "date": "2026-12-03",
@@ -41,22 +51,13 @@
             "openInterestNet": -106688
           }
         },
-        "status": "ok",
+        "status": "stale",
         "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F03&commodityId=TXF",
-        "collectedAt": "2026-12-03T10:31:48.001Z"
+        "collectedAt": "2026-12-03T10:31:48.001Z",
+        "error": "The operation was aborted due to timeout"
       },
-      "quote": {
-        "date": "2026-12-03",
-        "contract": "202612",
-        "close": 41999,
-        "change": 882,
-        "changePct": 2.15,
-        "status": "ok",
-        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F03&marketCode=0&commodity_id=TX",
-        "collectedAt": "2026-12-03T10:31:48.001Z"
-      },
-      "complete": true,
-      "message": "已重新取得完整盤後資料。"
+      "complete": false,
+      "message": "今日尚無完整收盤資料，顯示最近交易日。"
     },
     {
       "date": "2026-12-02",
