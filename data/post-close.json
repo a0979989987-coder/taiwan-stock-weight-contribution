@@ -1,6 +1,64 @@
 {
   "reports": [
     {
+      "date": "2026-12-18",
+      "collectedAt": "2026-12-18T11:34:05.080Z",
+      "checkedAt": "2026-12-18T11:34:05.080Z",
+      "cash": {
+        "date": "2026-12-18",
+        "close": 38437.38,
+        "change": 170.15,
+        "turnover": 1059704025774,
+        "changePct": 0.4446363115386194,
+        "status": "ok",
+        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261218",
+        "collectedAt": "2026-12-18T11:34:05.080Z"
+      },
+      "institutions": {
+        "date": "2026-12-18",
+        "foreign": 20770858207,
+        "trust": -2050597535,
+        "dealer": 1781352428,
+        "total": 20501613100,
+        "status": "ok",
+        "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261218",
+        "collectedAt": "2026-12-18T11:34:05.080Z"
+      },
+      "futures": {
+        "date": "2026-12-18",
+        "product": "TX",
+        "rows": {
+          "dealer": {
+            "tradingNet": -1021,
+            "openInterestNet": -2171
+          },
+          "trust": {
+            "tradingNet": 773,
+            "openInterestNet": 100549
+          },
+          "foreign": {
+            "tradingNet": -2883,
+            "openInterestNet": -104631
+          }
+        },
+        "status": "ok",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F18&commodityId=TXF",
+        "collectedAt": "2026-12-18T11:34:05.080Z"
+      },
+      "quote": {
+        "date": "2026-12-18",
+        "contract": "202701",
+        "close": 38757,
+        "change": 220,
+        "changePct": 0.57,
+        "status": "ok",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F18&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-18T11:34:05.080Z"
+      },
+      "complete": true,
+      "message": "已重新取得完整盤後資料。"
+    },
+    {
       "date": "2026-12-17",
       "collectedAt": "2026-12-17T15:17:07.580Z",
       "checkedAt": "2026-12-17T15:17:07.580Z",
