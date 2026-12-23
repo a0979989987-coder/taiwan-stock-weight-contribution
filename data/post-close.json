@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-23",
-      "collectedAt": "2026-12-23T12:37:24.808Z",
-      "checkedAt": "2026-12-23T12:37:24.808Z",
+      "collectedAt": "2026-12-23T12:40:39.849Z",
+      "checkedAt": "2026-12-23T12:40:39.849Z",
       "cash": {
         "date": "2026-12-23",
         "close": 37271.13,
@@ -12,7 +12,7 @@
         "changePct": -3.611198968435758,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261223",
-        "collectedAt": "2026-12-23T12:37:24.808Z"
+        "collectedAt": "2026-12-23T12:40:39.849Z"
       },
       "institutions": {
         "date": "2026-12-23",
@@ -22,7 +22,17 @@
         "total": -4948565565,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261223",
-        "collectedAt": "2026-12-23T12:37:24.808Z"
+        "collectedAt": "2026-12-23T12:40:39.849Z"
+      },
+      "quote": {
+        "date": "2026-12-23",
+        "contract": "202701",
+        "close": 37391,
+        "change": -1535,
+        "changePct": -3.94,
+        "status": "ok",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F23&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-23T12:40:39.849Z"
       },
       "futures": {
         "date": "2026-12-23",
@@ -43,17 +53,7 @@
         },
         "status": "ok",
         "sourceUrl": "https://www.taifex.com.tw/cht/3/futContractsDate?queryDate=2026%2F12%2F23&commodityId=TXF",
-        "collectedAt": "2026-12-23T12:37:24.808Z"
-      },
-      "quote": {
-        "date": "2026-12-23",
-        "contract": "202701",
-        "close": 37391,
-        "change": -1535,
-        "changePct": -3.94,
-        "status": "ok",
-        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F23&marketCode=0&commodity_id=TX",
-        "collectedAt": "2026-12-23T12:37:24.808Z"
+        "collectedAt": "2026-12-23T12:40:39.849Z"
       },
       "complete": true,
       "message": "已重新取得完整盤後資料。"
