@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-24",
-      "collectedAt": "2026-12-25T12:33:09.134Z",
-      "checkedAt": "2026-12-25T12:33:09.134Z",
+      "collectedAt": "2026-12-25T12:36:25.152Z",
+      "checkedAt": "2026-12-25T12:36:25.152Z",
       "cash": {
         "date": "2026-12-24",
         "close": 38040.02,
@@ -12,18 +12,7 @@
         "changePct": 2.062964015311583,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20261225",
-        "collectedAt": "2026-12-25T12:33:09.134Z"
-      },
-      "quote": {
-        "date": "2026-12-24",
-        "contract": "202701",
-        "close": 38306,
-        "change": 942,
-        "changePct": 2.52,
-        "status": "stale",
-        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F24&marketCode=0&commodity_id=TX",
-        "collectedAt": "2026-12-24T15:51:13.574Z",
-        "error": "官方資料來源回應 403"
+        "collectedAt": "2026-12-25T12:36:25.152Z"
       },
       "futures": {
         "date": "2026-12-24",
@@ -47,6 +36,17 @@
         "collectedAt": "2026-12-24T15:51:13.574Z",
         "error": "官方資料來源回應 403"
       },
+      "quote": {
+        "date": "2026-12-24",
+        "contract": "202701",
+        "close": 38306,
+        "change": 942,
+        "changePct": 2.52,
+        "status": "stale",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F24&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-24T15:51:13.574Z",
+        "error": "官方資料來源回應 403"
+      },
       "institutions": {
         "date": "2026-12-24",
         "foreign": 25299859370,
@@ -55,7 +55,7 @@
         "total": 22379070604,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261224",
-        "collectedAt": "2026-12-25T12:33:09.134Z"
+        "collectedAt": "2026-12-25T12:36:25.152Z"
       },
       "complete": false,
       "message": "今日尚無完整收盤資料，顯示最近交易日。"
