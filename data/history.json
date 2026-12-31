@@ -1,5 +1,162 @@
 [
   {
+    "date": "2026-12-31",
+    "previousDate": "2026-12-30",
+    "weightDate": "2026-12-31",
+    "savedAt": "2026-12-31T13:25:43.414Z",
+    "index": {
+      "close": 38835.27,
+      "previousClose": 39075.91,
+      "change": -240.6400000000067,
+      "changePct": -0.6158269890579814
+    },
+    "stocks": [
+      {
+        "rank": 1,
+        "code": "2330",
+        "name": "台積電",
+        "weight": 0.43920299999999995,
+        "close": 2150,
+        "previousClose": 2175,
+        "change": -25,
+        "changePct": -1.1494252873563218,
+        "points": -197.26732068655173
+      },
+      {
+        "rank": 2,
+        "code": "2454",
+        "name": "聯發科",
+        "weight": 0.047284,
+        "close": 3740,
+        "previousClose": 3720,
+        "change": 20,
+        "changePct": 0.5376344086021506,
+        "points": 9.933684561505379
+      },
+      {
+        "rank": 3,
+        "code": "2317",
+        "name": "鴻海",
+        "weight": 0.024893000000000002,
+        "close": 224.5,
+        "previousClose": 225.5,
+        "change": -1,
+        "changePct": -0.4434589800443459,
+        "points": -4.3135992356097566
+      },
+      {
+        "rank": 4,
+        "code": "2308",
+        "name": "台達電",
+        "weight": 0.022815,
+        "close": 1115,
+        "previousClose": 1090,
+        "change": 25,
+        "changePct": 2.293577981651376,
+        "points": 20.447635014908258
+      },
+      {
+        "rank": 5,
+        "code": "3711",
+        "name": "日月光投控",
+        "weight": 0.018066,
+        "close": 511,
+        "previousClose": 514,
+        "change": -3,
+        "changePct": -0.5836575875486382,
+        "points": -4.12030383303502
+      },
+      {
+        "rank": 6,
+        "code": "2881",
+        "name": "富邦金",
+        "weight": 0.014013,
+        "close": 127,
+        "previousClose": 128,
+        "change": -1,
+        "changePct": -0.78125,
+        "points": -4.277896303359375
+      },
+      {
+        "rank": 7,
+        "code": "1303",
+        "name": "南亞",
+        "weight": 0.011338999999999998,
+        "close": 181.5,
+        "previousClose": 194,
+        "change": -12.5,
+        "changePct": -6.443298969072164,
+        "points": -28.549081410438138
+      },
+      {
+        "rank": 8,
+        "code": "2882",
+        "name": "國泰金",
+        "weight": 0.010908,
+        "close": 94.4,
+        "previousClose": 94.7,
+        "change": -0.29999999999999716,
+        "changePct": -0.3167898627243898,
+        "points": -1.350285194128815
+      },
+      {
+        "rank": 9,
+        "code": "2412",
+        "name": "中華電",
+        "weight": 0.010663,
+        "close": 174.5,
+        "previousClose": 175,
+        "change": -0.5,
+        "changePct": -0.2857142857142857,
+        "points": -1.1904755095142858
+      },
+      {
+        "rank": 10,
+        "code": "2383",
+        "name": "台光電",
+        "weight": 0.009512,
+        "close": 3370,
+        "previousClose": 3415,
+        "change": -45,
+        "changePct": -1.3177159590043925,
+        "points": -4.897819184890191
+      },
+      {
+        "rank": 11,
+        "code": "2382",
+        "name": "廣達",
+        "weight": 0.009173,
+        "close": 283.5,
+        "previousClose": 289,
+        "change": -5.5,
+        "changePct": -1.9031141868512111,
+        "points": -6.821585720986161
+      },
+      {
+        "rank": 12,
+        "code": "2891",
+        "name": "中信金",
+        "weight": 0.008974,
+        "close": 57.9,
+        "previousClose": 58.3,
+        "change": -0.3999999999999986,
+        "changePct": -0.6861063464837025,
+        "points": -2.405950026346475
+      }
+    ],
+    "totals": {
+      "positive": 30.381319576413638,
+      "negative": -255.19431710485992,
+      "net": -224.8129975284463
+    },
+    "methodology": "previous-index-close × published-weight × close-to-close-return/v1",
+    "sources": {
+      "current": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261231&type=ALLBUT0999",
+      "previous": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261230&type=ALLBUT0999",
+      "weights": "https://www.taifex.com.tw/cht/9/futuresQADetail"
+    }
+  },
+  {
     "date": "2026-12-30",
     "previousDate": "2026-12-29",
     "weightDate": "2026-11-30",
