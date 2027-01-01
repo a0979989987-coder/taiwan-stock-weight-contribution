@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-31",
-      "collectedAt": "2027-01-01T13:57:09.737Z",
-      "checkedAt": "2027-01-01T13:57:09.737Z",
+      "collectedAt": "2027-01-01T14:52:17.038Z",
+      "checkedAt": "2027-01-01T14:52:17.038Z",
       "cash": {
         "date": "2026-12-31",
         "close": 38835.27,
@@ -12,7 +12,7 @@
         "changePct": -0.6158269890579644,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20270101",
-        "collectedAt": "2027-01-01T13:57:09.737Z"
+        "collectedAt": "2027-01-01T14:52:17.038Z"
       },
       "quote": {
         "date": "2026-12-31",
@@ -55,7 +55,7 @@
         "total": -19935232501,
         "status": "ok",
         "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261231",
-        "collectedAt": "2027-01-01T13:57:09.737Z"
+        "collectedAt": "2027-01-01T14:52:17.038Z"
       },
       "complete": false,
       "message": "今日尚無完整收盤資料，顯示最近交易日。"
