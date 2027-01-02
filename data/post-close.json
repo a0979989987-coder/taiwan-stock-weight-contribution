@@ -2,8 +2,8 @@
   "reports": [
     {
       "date": "2026-12-31",
-      "collectedAt": "2027-01-01T14:52:17.038Z",
-      "checkedAt": "2027-01-01T16:52:04.319Z",
+      "collectedAt": "2027-01-02T12:35:23.827Z",
+      "checkedAt": "2027-01-02T12:35:23.827Z",
       "cash": {
         "date": "2026-12-31",
         "close": 38835.27,
@@ -11,19 +11,18 @@
         "turnover": 550059660600,
         "changePct": -0.6158269890579644,
         "status": "ok",
-        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20270101",
-        "collectedAt": "2027-01-01T14:52:17.038Z"
+        "sourceUrl": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=json&date=20270102",
+        "collectedAt": "2027-01-02T12:35:23.827Z"
       },
-      "quote": {
+      "institutions": {
         "date": "2026-12-31",
-        "contract": "202701",
-        "close": 38870,
-        "change": -320,
-        "changePct": -0.82,
-        "status": "stale",
-        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F31&marketCode=0&commodity_id=TX",
-        "collectedAt": "2026-12-31T14:23:18.339Z",
-        "error": "官方資料來源回應 403"
+        "foreign": -21471246986,
+        "trust": -394546557,
+        "dealer": 1930561042,
+        "total": -19935232501,
+        "status": "ok",
+        "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261231",
+        "collectedAt": "2027-01-02T12:35:23.827Z"
       },
       "futures": {
         "date": "2026-12-31",
@@ -47,18 +46,19 @@
         "collectedAt": "2026-12-31T14:23:18.339Z",
         "error": "官方資料來源回應 403"
       },
-      "institutions": {
+      "quote": {
         "date": "2026-12-31",
-        "foreign": -21471246986,
-        "trust": -394546557,
-        "dealer": 1930561042,
-        "total": -19935232501,
-        "status": "ok",
-        "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=json&type=day&dayDate=20261231",
-        "collectedAt": "2027-01-01T14:52:17.038Z"
+        "contract": "202701",
+        "close": 38870,
+        "change": -320,
+        "changePct": -0.82,
+        "status": "stale",
+        "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport?queryDate=2026%2F12%2F31&marketCode=0&commodity_id=TX",
+        "collectedAt": "2026-12-31T14:23:18.339Z",
+        "error": "官方資料來源回應 403"
       },
       "complete": false,
-      "message": "台北時間 13:30 後才抓取盤後資料，保留最近結果。"
+      "message": "今日尚無完整收盤資料，顯示最近交易日。"
     },
     {
       "date": "2026-12-30",
